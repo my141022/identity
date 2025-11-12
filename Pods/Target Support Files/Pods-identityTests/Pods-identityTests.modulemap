@@ -1,0 +1,6 @@
+framework module Pods_identityTests {
+  umbrella header "Pods-identityTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

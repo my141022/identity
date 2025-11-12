@@ -1,0 +1,453 @@
+{
+  "identifier" : "89D4E5C9",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "99.99",
+      "familyShareable" : false,
+      "internalID" : "6471656930",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "10000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.10000coin",
+      "referenceName" : "10000coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "79.99",
+      "familyShareable" : false,
+      "internalID" : "6480025539",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "10000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.10000coin2",
+      "referenceName" : "10000coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "9.99",
+      "familyShareable" : false,
+      "internalID" : "6471656808",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "1000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.1000coin",
+      "referenceName" : "1000coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "7.99",
+      "familyShareable" : false,
+      "internalID" : "6480025788",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "1000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.1000coin2",
+      "referenceName" : "1000coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6471656462",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "100coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.100coin",
+      "referenceName" : "100coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : false,
+      "internalID" : "6480025798",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "100coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.100coin2",
+      "referenceName" : "100coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "19.99",
+      "familyShareable" : false,
+      "internalID" : "6471657039",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "2000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.2000coin",
+      "referenceName" : "2000coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "14.99",
+      "familyShareable" : false,
+      "internalID" : "6480025786",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "2000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.2000coin2",
+      "referenceName" : "2000coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "6471656627",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "200coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.200coin",
+      "referenceName" : "200coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "6480025795",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "200coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.200coin2",
+      "referenceName" : "200coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "29.99",
+      "familyShareable" : false,
+      "internalID" : "6471656901",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "3000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.3000coin",
+      "referenceName" : "3000coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "24.99",
+      "familyShareable" : false,
+      "internalID" : "6480025724",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "3000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.3000coin2",
+      "referenceName" : "3000coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "6471656801",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "300coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.300coin",
+      "referenceName" : "300coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "1.99",
+      "familyShareable" : false,
+      "internalID" : "6480025679",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "300coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.300coin2",
+      "referenceName" : "300coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "49.99",
+      "familyShareable" : false,
+      "internalID" : "6471656883",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "5000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.5000coin",
+      "referenceName" : "5000coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "39.99",
+      "familyShareable" : false,
+      "internalID" : "6480025585",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "5000coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.5000coin2",
+      "referenceName" : "5000coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6471656554",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "500coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.500coin",
+      "referenceName" : "500coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "6480025713",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "500coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.500coin2",
+      "referenceName" : "500coin2",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.49",
+      "familyShareable" : false,
+      "internalID" : "6471939260",
+      "localizations" : [
+        {
+          "description" : "コインを使ってコミュニティーに参加すると会員限定の特典を得ることができます。",
+          "displayName" : "50coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.50coin",
+      "referenceName" : "50coin",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "0.49",
+      "familyShareable" : false,
+      "internalID" : "6480025931",
+      "localizations" : [
+        {
+          "description" : "コインを使って動画や作品など様々な物を購入できます。",
+          "displayName" : "50coin",
+          "locale" : "ja"
+        }
+      ],
+      "productID" : "com.SmallCommunity.identity.50coin2",
+      "referenceName" : "50coin2",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6471334894",
+    "_developerTeamID" : "MMAD67DB8S",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 735375542.02589905,
+    "_locale" : "ja",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21478604",
+      "localizations" : [
+
+      ],
+      "name" : "BMRlG3xRSjMu1gl47VpcAGd9WoK2",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "6499040225",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "会員限定の投稿欄の閲覧やコミュニティ内でのチャットをする事ができるようになります。",
+              "displayName" : "3ヶ月会員のサブスクリプション",
+              "locale" : "ja"
+            }
+          ],
+          "productID" : "com.SmallCommunity.identity.2.BMRlG3xRSjMu1gl47VpcAGd9WoK2",
+          "recurringSubscriptionPeriod" : "P3M",
+          "referenceName" : "3ヶ月",
+          "subscriptionGroupID" : "21478604",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "19.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6499040379",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "会員限定の投稿欄の閲覧やコミュニティ内でのチャットをする事ができるようになります。",
+              "displayName" : "6ヶ月会員のサブスクリプション",
+              "locale" : "ja"
+            }
+          ],
+          "productID" : "com.SmallCommunity.identity.3.BMRlG3xRSjMu1gl47VpcAGd9WoK2",
+          "recurringSubscriptionPeriod" : "P6M",
+          "referenceName" : "6ヶ月",
+          "subscriptionGroupID" : "21478604",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "2.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "6499039728",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "会員限定の投稿欄の閲覧やコミュニティ内でのチャットをする事ができるようになります。",
+              "displayName" : "1ヶ月会員のサブスクリプション",
+              "locale" : "ja"
+            }
+          ],
+          "productID" : "com.SmallCommunity.identity.1.BMRlG3xRSjMu1gl47VpcAGd9WoK2",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "１ヶ月",
+          "subscriptionGroupID" : "21478604",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
